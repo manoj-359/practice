@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Links to Profiles</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 40px;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 30px;
+        }
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+        img {
+            border-radius: 8px;
+            object-fit: cover;
+            border: 2px solid #2980b9;
+            transition: transform 0.2s;
+        }
+        img:hover {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Click an Image to View the Profile</h1>
+    <p>Select either photo below to navigate to the corresponding profile page.</p>
+
+    <div class="gallery">
+        <!-- Your Image Link -->
+        <div class="card">
+            <a href="my_profile.html">
+                <img src="https://i.pinimg.com/originals/13/d5/36/13d536c536b7753067fd72ed4770dec7.jpg?nii=t" alt="My Photo" width="220" height="250">
+            </a>
+            <h3>My Profile</h3>
+        </div>
+
+        <!-- Friend's Image Link -->
+        <div class="card">
+            <a href="friend_profile.html">
+                <img src="friend.jpg" alt="Friend's Photo" width="220" height="250">
+            </a>
+            <h3>Friend's Profile</h3>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Hyperlinks Demonstration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px 40px;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2980b9;
+            margin-top: 25px;
+        }
+        .section {
+            background-color: #f9f9f9;
+            padding: 15px 20px;
+            border-left: 4px solid #2980b9;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+        code {
+            background-color: #eee;
+            padding: 2px 5px;
+            border-radius: 3px;
+            color: #c7254e;
+        }
+        a {
+            color: #1a73e8;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="top">Working of Hyperlinks in HTML</h1>
+    <p>The anchor tag (<code>&lt;a&gt;</code>) creates clickable hyperlinks. Its destination is set with the <code>href</code> attribute, and where the link opens is controlled by the <code>target</code> attribute.</p>
+
+    <!-- 1. href Attribute Examples -->
+    <div class="section">
+        <h2>1. The <code>href</code> Attribute (Hypertext Reference)</h2>
+        <p><code>href</code> specifies the URL or target location a link points to:</p>
+        <ul>
+            <li>
+                <strong>External Link (Full URL):</strong>
+                <a href="https://mozilla.org">Visit MDN Web Docs</a>
+                <br><code>&lt;a href="https://mozilla.org"&gt;Visit MDN Web Docs&lt;/a&gt;</code>
+            </li>
+            <li>
+                <strong>Relative Link (Local File/Path):</strong>
+                <a href="about.html">Go to About Page</a>
+                <br><code>&lt;a href="about.html"&gt;Go to About Page&lt;/a&gt;</code>
+            </li>
+            <li>
+                <strong>Anchor / Jump Link (Same Page Section):</strong>
+                <a href="#bottom-notes">Jump to Summary Notes</a>
+                <br><code>&lt;a href="#bottom-notes"&gt;Jump to Summary Notes&lt;/a&gt;</code>
+            </li>
+            <li>
+                <strong>Email &amp; Phone Links:</strong>
+                <a href="mailto:student@example.com">Send Email</a> |
+                <a href="tel:+919876543210">Call Support</a>
+                <br><code>&lt;a href="mailto:student@example.com"&gt;Send Email&lt;/a&gt;</code>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 2. target Attribute Examples -->
+    <div class="section">
+        <h2>2. The <code>target</code> Attribute (Where the Link Opens)</h2>
+        <p><code>target</code> tells the browser which browsing context (tab, window, or frame) should load the linked resource:</p>
+        <ul>
+            <li>
+                <strong><code>target="_self"</code> (Default):</strong> Opens the link in the same tab or frame where it was clicked.
+                <br><a href="#top" target="_self">Back to Top (Same Tab)</a>
+                <br><code>&lt;a href="#top" target="_self"&gt;Back to Top&lt;/a&gt;</code>
+            </li>
+            <li>
+                <strong><code>target="_blank"</code>:</strong> Opens the link in a new browser tab or window. Adding <code>rel="noopener noreferrer"</code> is recommended for security.
+                <br><a href="https://w3.org" target="_blank" rel="noopener noreferrer">Open W3C in New Tab</a>
+                <br><code>&lt;a href="https://w3.org" target="_blank" rel="noopener noreferrer"&gt;Open W3C&lt;/a&gt;</code>
+            </li>
+            <li>
+                <strong><code>target="_parent"</code>:</strong> Opens the link in the immediate parent frame (useful inside nested frames/iframes; otherwise behaves like <code>_self</code>).
+                <br><code>&lt;a href="page.html" target="_parent"&gt;Open in Parent Frame&lt;/a&gt;</code>
+            </li>
+            <li>
+                <strong><code>target="_top"</code>:</strong> Opens the link in the full body of the window, breaking out of any frames or iframes.
+                <br><code>&lt;a href="page.html" target="_top"&gt;Open in Full Window&lt;/a&gt;</code>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 3. Summary Notes -->
+    <div class="section" id="bottom-notes">
+        <h2>3. Quick Summary</h2>
+        <p><strong><code>&lt;a&gt;</code></strong>: Wraps the clickable text, image, or element.</p>
+        <p><strong><code>href</code></strong>: Defines <em>where</em> to go (external URL, relative path, <code>#id</code> anchor, <code>mailto:</code>, or <code>tel:</code>).</p>
+        <p><strong><code>target</code></strong>: Defines <em>where to open</em> it (<code>_self</code>, <code>_blank</code>, <code>_parent</code>, <code>_top</code>).</p>
+    </div>
+
+</body>
+</html>

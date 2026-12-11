@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thumbnail Image Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 30px;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 25px;
+        }
+        .thumb-card {
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            width: 120px;
+        }
+        .thumb-card img {
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            object-fit: cover;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .thumb-card img:hover {
+            transform: scale(1.06);
+            border-color: #1a73e8;
+        }
+        .caption {
+            margin-top: 8px;
+            font-size: 13px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Photo Gallery (Thumbnail Technique)</h1>
+    <p>Click any <strong>100 &times; 100</strong> thumbnail below to view its full-sized image.</p>
+
+    <div class="gallery">
+        <!-- Image 1 -->
+        <div class="thumb-card">
+            <a href="photo1_full.jpg" target="_blank" title="View full-sized Mountain Landscape">
+                <img src="photo1_thumb.jpg" alt="Mountain Landscape" width="100" height="100">
+            </a>
+            <div class="caption">Mountains</div>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="thumb-card">
+            <a href="photo2_full.jpg" target="_blank" title="View full-sized Ocean Sunset">
+                <img src="photo2_thumb.jpg" alt="Ocean Sunset" width="100" height="100">
+            </a>
+            <div class="caption">Ocean Sunset</div>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="thumb-card">
+            <a href="photo3_full.jpg" target="_blank" title="View full-sized Forest Trail">
+                <img src="photo3_thumb.jpg" alt="Forest Trail" width="100" height="100">
+            </a>
+            <div class="caption">Forest Trail</div>
+        </div>
+
+        <!-- Image 4 -->
+        <div class="thumb-card">
+            <a href="photo4_full.jpg" target="_blank" title="View full-sized City Skyline">
+                <img src="photo4_thumb.jpg" alt="City Skyline" width="100" height="100">
+            </a>
+            <div class="caption">City Skyline</div>
+        </div>
+
+        <!-- Image 5 -->
+        <div class="thumb-card">
+            <a href="photo5_full.jpg" target="_blank" title="View full-sized Desert Dunes">
+                <img src="photo5_thumb.jpg" alt="Desert Dunes" width="100" height="100">
+            </a>
+            <div class="caption">Desert Dunes</div>
+        </div>
+    </div>
+
+</body>
+</html>
